@@ -1,0 +1,35 @@
+# --- Ambientes Virtuais (Seu pedido principal) ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Bytecode e Caches do Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.db
+*.sqlite3
+
+# --- Ferramentas de Teste e Qualidade ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# --- Distribuição e Builds ---
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+
+# --- IDEs e Editores (Opcional, mas recomendado) ---
+.vscode/
+.idea/
+*.swp
+
+# --- Logs ---
+*.log
